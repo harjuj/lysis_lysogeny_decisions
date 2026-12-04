@@ -6,6 +6,9 @@ pathway and a lysogenic pathway — that race to cross a critical protein
 threshold. Includes matching analytical (mean-field / first-passage-time)
 predictions for comparison against the simulated statistics.
 
+This code accompanies Harju et al., *PRX Life* (2026),
+[doi:10.1103/b6hw-cxdf](https://doi.org/10.1103/b6hw-cxdf).
+
 ## Requirements
 
 - Julia 1.13 (`Manifest.toml` was resolved with it; with an older Julia, delete
