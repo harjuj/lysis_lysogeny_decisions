@@ -142,3 +142,15 @@ function pred_P_lyso(k_txs, k_trs, k_ms, k_p, p_crits)
         return 1. - integral
     end
 end
+
+# Analytical lysogeny threshold MOI g_lyso(k_p): smallest MOI at which the lysogenic protein
+# (late-time mean g k_tx k_tr (t/k_p - 1/k_p^2)) reaches p*_lyso before the lytic protein
+# (mean g k_tx k_tr t^2/2) reaches p*_lyt. With a_i = k_tx,i k_tr,i / p*_i and R = a_lyso/a_lyt,
+# g_lyso = k_p^2 / (a_lyso (R - 1 + R sqrt(1 - 2/R))); requires R >= 2. Index 1 = lytic, 2 = lysogenic.
+# Same as g_lyso in scripts/plots_fig_1.jl, where k_tr is given in units of p*.
+function g_lyso(k_p, k_txs, k_trs, p_crits)
+    a = k_txs .* k_trs ./ p_crits
+    R = a[2] / a[1]
+    @assert R >= 2 "g_lyso needs R >= 2, got R=$R"
+    return k_p^2 / (a[2] * (R - 1 + R * sqrt(1 - 2 / R)))
+end
