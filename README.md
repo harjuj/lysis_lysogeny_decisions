@@ -8,7 +8,8 @@ predictions for comparison against the simulated statistics.
 
 ## Requirements
 
-- Julia 1.10 or later (developed and tested with Julia 1.12).
+- Julia 1.13 (`Manifest.toml` was resolved with it; with an older Julia, delete
+  `Manifest.toml` before setup so that packages are re-resolved).
 - All package dependencies are declared in `Project.toml`.
 
 ## Setup
@@ -37,8 +38,7 @@ This downloads and precompiles `HDF5`, `Plots`, `StatsBase`, `SpecialFunctions`,
   statistics to `results/`.
 - `scripts/plot_*.jl` — read the HDF5 files under `results/` and produce PDF
   figures under `plots/`.
-- `results/`, `plots/` — generated data and figures (not version-controlled;
-  `.h5`/`.pdf` files are gitignored).
+- `results/`, `plots/` — generated data (`.h5`) and figures (`.pdf`).
 
 ## Species convention
 
@@ -63,7 +63,7 @@ script first, then the plot script:
 | --- | --- | --- | --- |
 | `run_sims_lambda_like.jl` | `results/vary_MOI` | `plot_stats.jl` | `plots/vary_MOI` |
 | `run_sims_vary_MOI_kp.jl` | `results/vary_MOI_kp` | `plot_vary_MOI_kp.jl` | `plots/vary_MOI_kp` |
-| `run_sims_T2.jl` | `results/vary_T2` | `plot_T2.jl` | `plots/vary_T2` |
+| `run_sims_vary_T2.jl` | `results/vary_T2` | `plot_T2.jl` | `plots/vary_T2` |
 
 `scripts/plot_individual_trajectories.jl` and `scripts/plots_fig_1.jl` are
 self-contained: the former runs its own small batch of simulations directly
