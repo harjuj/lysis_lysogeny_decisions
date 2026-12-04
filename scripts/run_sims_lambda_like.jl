@@ -125,7 +125,7 @@ function main(out_dir="results/vary_MOI")
             N_sims = 5000
 
             k_txs = [2.2, 5.2]                     # transcription rates [/min] at MOI=1
-            k_ps  = [0.0, 0]#log(2)] #proteolysis rates [/min/protein]
+            k_ps  = [0.0, log(2)] #proteolysis rates [/min/protein]
 
             max_t     = 8.0        # minutes
             dt_sample = 1.0 / 60.0 # 1 second, converted to minutes
