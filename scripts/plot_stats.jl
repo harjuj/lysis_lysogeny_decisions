@@ -5,6 +5,7 @@ using Printf
 include("../src/io.jl")
 include("../src/theory.jl")
 include("../src/plotting.jl")
+include("../src/experimental_data.jl")
 
 setup_plot_theme(size=(580, 400), titlefont=true)
 
@@ -149,6 +150,7 @@ function main_p_lyso_comparison_kp(results_dir="results/vary_MOI", plots_dir="pl
     groups = Dict{Tuple{Vector{Float64},Vector{Float64},Vector{Float64}},
                   Dict{Float64,Tuple{Vector{Float64}, Vector{Float64}, Dict}}}()
 
+    exp_data = load_zeng2010_lysogeny(series="Short cells")
     for (root, stats_files) in find_stats_files(results_dir)
         for fname in stats_files
             fpath = joinpath(root, fname)
@@ -183,6 +185,8 @@ function main_p_lyso_comparison_kp(results_dir="results/vary_MOI", plots_dir="pl
 
         plt = plot_p_lyso_comparison_kp(mois1, p_lyso0, p_lyso1, k_txs, k_trs, k_dms, kp1, sc1[:p_crit_scale])
         savefig(plt, joinpath(out_dir, "$(label)_p_lyso_kp_comparison.pdf"))
+        scatter!(plt, exp_data.MOI, exp_data.pct_lysogeny./100, label="Zeng et al.", yerror=exp_data.sem_pct./100, markerfillalpha=0.2, markercolor=:white, markerstrokecolor=:black, marker=:diamond)
+        savefig(plt, joinpath(out_dir, "$(label)_p_lyso_kp_comparison_with_zeng.pdf"))
     end
 end
 

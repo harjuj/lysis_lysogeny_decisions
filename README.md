@@ -21,7 +21,7 @@ julia --project=. -e 'using Pkg; Pkg.instantiate()'
 ```
 
 This downloads and precompiles `HDF5`, `Plots`, `StatsBase`, `SpecialFunctions`,
-`LaTeXStrings`, and `QuadGK` into a project-local environment.
+`LaTeXStrings`, `QuadGK`, `CSV`, and `DataFrames` into a project-local environment.
 
 ## Repository layout
 
@@ -34,11 +34,14 @@ This downloads and precompiles `HDF5`, `Plots`, `StatsBase`, `SpecialFunctions`,
 - `src/plotting.jl` — shared Plots.jl theme, color palette, LaTeX axis
   labels, and small plotting helpers (e.g. NaN-ing out non-positive values
   for log-scale axes) used by all `scripts/plot_*.jl` scripts.
+- `src/experimental_data.jl` — loaders for the CSV files in `experimental_data/`.
 - `scripts/run_sims_*.jl` — run batches of simulations and write aggregated
   statistics to `results/`.
 - `scripts/plot_*.jl` — read the HDF5 files under `results/` and produce PDF
   figures under `plots/`.
 - `results/`, `plots/` — generated data (`.h5`) and figures (`.pdf`).
+- `experimental_data/` — published data digitized for comparison with the
+  model; sources and extraction methods are in `experimental_data/PROVENANCE.md`.
 
 ## Species convention
 
