@@ -1,0 +1,6 @@
+strain,genotype,table1_exp,lysogenization_pct,pregrowth_C,cII_panel,symbol,cII_growth_C,t50_min,alt_panel_t50_min,match_rule
+AD16,WT,1,2.4,30,Fig. 3B,●,30,1.4,1.18,pregrowth temperature matched
+AK990,DhflKC,2,40.6,30,Fig. 3B,■,30,4.73,4.17,pregrowth temperature matched
+AK525,zgj-525::IS1A (low FtsH),5,81.9,30,Fig. 3B,▲,30,19.15,4.59,pregrowth temperature matched
+AD16/pBAD18,WT + vector,6,3.0,37,Fig. 3A,○,37,1.26,,pregrowth temperature matched
+AD16/pKH178,WT + hflK+C+,7,42.8,37,Fig. 3A,◇,37,3.77,,pregrowth temperature matched

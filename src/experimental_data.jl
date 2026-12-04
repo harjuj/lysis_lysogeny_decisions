@@ -13,3 +13,9 @@ function load_zeng2010_lysogeny(; series::Union{Nothing,AbstractString}=nothing,
     return df
 end
 
+# cII half-life (t50_min) vs % lysogenization across host strains (Kihara et al.).
+# alt_panel_t50_min is `missing` where no alternative panel value exists.
+function load_cII_halflife_lysogenization(;
+        path=joinpath(EXPERIMENTAL_DATA_DIR, "cII_halflife_vs_lysogenization.csv"))
+    return CSV.read(path, DataFrame)
+end

@@ -1,0 +1,69 @@
+panel,symbol,strain,genotype,chase_min,cII_pct,quality
+3A,●,AD16,WT,0.5,100.0,norm
+3A,●,AD16,WT,1.0,63.7,ok
+3A,●,AD16,WT,2.0,17.2,at axis floor
+3A,○,AD16/pBAD18,WT + vector,0.5,100.0,norm
+3A,○,AD16/pBAD18,WT + vector,1.0,69.3,ok
+3A,○,AD16/pBAD18,WT + vector,2.0,19.6,ok
+3A,■,AK990,DhflKC,0.5,100.0,norm
+3A,■,AK990,DhflKC,1.0,91.0,ok
+3A,■,AK990,DhflKC,2.0,80.0,overlap
+3A,■,AK990,DhflKC,4.0,51.8,ok
+3A,■,AK990,DhflKC,8.0,22.6,ok
+3A,▲,AK525,zgj-525::IS1A,0.5,100.0,norm
+3A,▲,AK525,zgj-525::IS1A,1.0,84.9,overlap
+3A,▲,AK525,zgj-525::IS1A,2.0,75.0,overlap
+3A,▲,AK525,zgj-525::IS1A,4.0,55.7,ok
+3A,▲,AK525,zgj-525::IS1A,8.0,26.9,ok
+3A,◇,AD16/pKH178,hflKC overexpr.,0.5,100.0,norm
+3A,◇,AD16/pKH178,hflKC overexpr.,1.0,90.0,overlap
+3A,◇,AD16/pKH178,hflKC overexpr.,2.0,88.4,ok
+3A,◇,AD16/pKH178,hflKC overexpr.,4.0,46.4,ok
+3A,◇,AD16/pKH178,hflKC overexpr.,8.0,20.8,ok
+3B,●,AD16,WT,1.0,100.0,norm
+3B,●,AD16,WT,2.5,7.5,ok
+3B,■,AK990,DhflKC,1.0,100.0,norm
+3B,■,AK990,DhflKC,2.5,66.8,ok
+3B,■,AK990,DhflKC,5.0,48.3,ok
+3B,■,AK990,DhflKC,10.0,17.3,ok
+3B,▲,AK525,zgj-525::IS1A,1.0,100.0,norm
+3B,▲,AK525,zgj-525::IS1A,2.5,88.8,ok
+3B,▲,AK525,zgj-525::IS1A,5.0,84.7,ok
+3B,▲,AK525,zgj-525::IS1A,10.0,66.3,ok
+3B,▲,AK525,zgj-525::IS1A,20.0,48.7,ok
+2A,●,AD16,WT,0.5,100.0,norm
+2A,●,AD16,WT,10.0,65.4,overlap
+2A,●,AD16,WT,20.0,36.0,overlap
+2A,●,AD16,WT,40.0,10.7,overlap
+2A,○,AK1339,hflA150,0.5,100.0,norm
+2A,○,AK1339,hflA150,10.0,60.0,ok
+2A,○,AK1339,hflA150,20.0,40.0,ok
+2A,○,AK1339,hflA150,40.0,10.4,overlap
+2A,◇,AK990,DhflKC,0.5,100.0,norm
+2A,◇,AK990,DhflKC,10.0,64.0,overlap
+2A,◇,AK990,DhflKC,20.0,32.7,ok
+2A,◇,AK990,DhflKC,40.0,9.8,overlap
+2A,▲,AK525,zgj-525::IS1A,0.5,100.0,norm
+2A,▲,AK525,zgj-525::IS1A,10.0,66.0,overlap
+2A,▲,AK525,zgj-525::IS1A,20.0,52.0,overlap
+2A,▲,AK525,zgj-525::IS1A,40.0,56.5,ok
+2A,△,AK1301,DhflKC zgj-525,0.5,100.0,norm
+2A,△,AK1301,DhflKC zgj-525,10.0,73.0,ok
+2A,△,AK1301,DhflKC zgj-525,20.0,58.0,ok
+2A,△,AK1301,DhflKC zgj-525,40.0,41.0,ok
+2B,● 30C,AD16,"WT, chase 30C",0.5,100.0,norm
+2B,● 30C,AD16,"WT, chase 30C",10.0,70.0,ok
+2B,● 30C,AD16,"WT, chase 30C",20.0,48.6,ok
+2B,● 30C,AD16,"WT, chase 30C",40.0,28.8,ok
+2B,○ 30C,AK1339,"hflA150, chase 30C",0.5,100.0,norm
+2B,○ 30C,AK1339,"hflA150, chase 30C",10.0,90.0,ok
+2B,○ 30C,AK1339,"hflA150, chase 30C",20.0,66.5,ok
+2B,○ 30C,AK1339,"hflA150, chase 30C",40.0,46.9,ok
+2B,● 43C,AD16,"WT, chase 43C",0.5,100.0,norm
+2B,● 43C,AD16,"WT, chase 43C",10.0,16.0,ok
+2B,● 43C,AD16,"WT, chase 43C",20.0,9.5,overlap
+2B,● 43C,AD16,"WT, chase 43C",40.0,4.7,overlap
+2B,○ 43C,AK1339,"hflA150, chase 43C",0.5,100.0,norm
+2B,○ 43C,AK1339,"hflA150, chase 43C",10.0,17.5,ok
+2B,○ 43C,AK1339,"hflA150, chase 43C",20.0,9.5,overlap
+2B,○ 43C,AK1339,"hflA150, chase 43C",40.0,4.7,overlap
